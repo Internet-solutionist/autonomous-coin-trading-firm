@@ -1,0 +1,1 @@
+the diag script we created for verification (the guarded version)
