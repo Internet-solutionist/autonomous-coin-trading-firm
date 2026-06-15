@@ -1,1 +1,1 @@
-[the current version with @st.cache_data on fetch and strip]
+# The version with @st.cache_data on fetch_recent_decisions + the strip logic + try/except around DF

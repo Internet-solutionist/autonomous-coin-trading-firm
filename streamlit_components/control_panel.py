@@ -1,1 +1,1 @@
-[the version with the new @st.cache_data on get_control_status and clears]
+# The version with @st.cache_data(ttl=3) on get_control_status + .clear() calls on the action buttons (the fix for the hang)

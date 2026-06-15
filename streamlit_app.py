@@ -1,1 +1,1 @@
-[the full current streamlit_app.py after our edits]
+# The full current streamlit_app.py content after all our stability edits (big CSS, render_control_panel, the Refresh button with cache clear, the cached _get_health, etc. - use the exact text from the last successful read_file in the session)
